@@ -113,3 +113,5 @@ unless the registration sets `"include_prereleases": true`, so a beta does not
 reach everyone by accident. If most of your releases are betas, that switch is
 what you want — but remember the catalog will then show a beta as the latest
 version.
+
+<!-- pr test -->
