@@ -1,0 +1,21 @@
+{
+  "id": "prtest-alpha",
+  "name": "PRTest Alpha",
+  "author": "PR Test",
+  "description": "Test mod PRTest Alpha.",
+  "tags": [
+    "Utility"
+  ],
+  "releases": [
+    {
+      "version": "1.0.0",
+      "minecraft_versions": [
+        "1.26.45.1"
+      ],
+      "download_type": "direct",
+      "download_url": "https://github.com/QYCottage/BedrockTools/releases/download/v1.5.14/BedrockTools.levipack",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "published_at": "2026-11-01T00:00:00Z"
+    }
+  ]
+}
