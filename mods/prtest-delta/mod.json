@@ -1,0 +1,21 @@
+{
+  "id": "prtest-delta",
+  "name": "PRTest Delta",
+  "author": "PR Test",
+  "description": "Test mod PRTest Delta.",
+  "tags": [
+    "Utility"
+  ],
+  "releases": [
+    {
+      "version": "2.0.0",
+      "minecraft_versions": [
+        "1.26.45.1"
+      ],
+      "download_type": "direct",
+      "download_url": "https://github.com/QYCottage/BedrockTools/releases/download/v1.5.14/BedrockTools.levipack",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "published_at": "2026-11-01T00:00:00Z"
+    }
+  ]
+}
